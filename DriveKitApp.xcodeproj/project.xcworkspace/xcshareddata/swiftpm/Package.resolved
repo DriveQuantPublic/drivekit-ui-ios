@@ -1,5 +1,5 @@
 {
-  "originHash" : "efac5b69f8a4dd423f232df33774f8c40e3566d1ba7ccae6738856a396b2f0eb",
+  "originHash" : "5facb2b8ce3711dd8f6821d31cc859c29c220c374638d747a33b01b37855a6cc",
   "pins" : [
     {
       "identity" : "charts",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/DriveQuantPublic/drivekit-sdk-spm.git",
       "state" : {
-        "revision" : "3f896879d9f8a15fb17faaa50b7cea535cc1970c",
-        "version" : "3.4.0-beta1"
+        "revision" : "f9f1eea295e4460d4af5e5eced531191c37b142e",
+        "version" : "4.2.0"
       }
     },
     {

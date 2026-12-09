@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/DriveQuantPublic/drivekit-sdk-spm.git",
       "state" : {
-        "revision" : "2f1c765b89be5564b9c52f6d1aedee868f102f87",
-        "version" : "4.2.0-beta1"
+        "revision" : "f9f1eea295e4460d4af5e5eced531191c37b142e",
+        "version" : "4.2.0"
       }
     },
     {

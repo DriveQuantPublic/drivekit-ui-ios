@@ -27,7 +27,7 @@ public class BeaconViewModel {
     var clBeacon: CLBeacon?
     var vehicles: [DKVehicle] = []
 
-    private let beaconScanner = DKBeaconScanner()
+    @MainActor private lazy var beaconScanner = DKBeaconScanner()
 
     var analyticsTagKey: String {
         get {
@@ -77,6 +77,7 @@ public class BeaconViewModel {
         return vehicle?.computeName() ?? ""
     }
 
+    @MainActor
     func startBeaconScan(completion: @escaping () -> Void) {
         if let beacon = self.beacon {
             DriveKitLog.shared.infoLog(
@@ -102,10 +103,12 @@ public class BeaconViewModel {
         }
     }
 
+    @MainActor
     func stopBeaconScan() {
         self.beaconScanner.stopBeaconScan()
     }
 
+    @MainActor
     func startBeaconInfoScan() {
         self.beaconScanner.startBeaconInfoScan { result in
             switch result {
@@ -119,6 +122,7 @@ public class BeaconViewModel {
         }
     }
 
+    @MainActor
     func stopBeaconInfoScan() {
         self.beaconScanner.stopBeaconInfoScan()
     }
